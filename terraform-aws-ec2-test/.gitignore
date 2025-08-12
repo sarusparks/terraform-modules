@@ -41,13 +41,14 @@
 
 # testing/
 
-# Ignore local .terraform directories and files
-**/.terraform/*
-*.terraform.lock.hcl
+# Ignore all local Terraform working directories
+**/.terraform/
 
-# Ignore Terraform provider binaries
-**/terraform-provider-*.exe
-**/terraform-provider-*.zip
+# Ignore Terraform lock files
+**/.terraform.lock.hcl
+
+# Ignore Terraform provider binaries (any OS/arch)
+**/terraform-provider-*
 
 # Ignore SSH public keys
 *.pub
