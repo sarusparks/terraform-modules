@@ -41,18 +41,25 @@
 
 # testing/
 
-# Local .terraform directories
+# Ignore local .terraform directories and files
 **/.terraform/*
+*.terraform.lock.hcl
+
+# Ignore Terraform provider binaries
+**/terraform-provider-*.exe
+**/terraform-provider-*.zip
+
+# Ignore SSH public keys
 *.pub
 
-# .tfstate files
+# Ignore Terraform state files
 *.tfstate
 *.tfstate.*
 
-# Crash log files
+# Ignore crash log files
 crash.log
 
-# Exclude all .tfvars files (sensitive data)
+# Ignore sensitive variable files
 *.tfvars
 
 # Ignore override files
@@ -61,15 +68,16 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 
-# Include override files you do wish to add to version control using negated pattern
-# !example_override.tf
-
-# Ignore tfplan files (plan output)
+# Ignore Terraform plan output files
 *.tfplan
 
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
 
-# Ignore terragrunt cache
+# Ignore Terragrunt cache
 .terragrunt-cache
+
+# Ignore backup files
+*.bak
+*.backup
