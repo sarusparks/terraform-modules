@@ -1,1 +1,0 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"backend","Source":"git::https://github.com/royal-surnoi/terraform-aws-security-group.git?ref=main","Dir":".terraform/modules/backend"}]}
